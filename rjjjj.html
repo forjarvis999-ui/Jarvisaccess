@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Even or Odd Check</title>
+    <script>
+        // Function to check if a number is even or odd
+        function checkEvenOdd() {
+            // Get the value from the input field
+            let number = parseInt(document.getElementById("numInput").value);
+
+            // Check if the number is even or odd
+            if (number % 2 === 0) {
+                alert(number + " is an Even number.");
+            } else {
+                alert(number + " is an Odd number.");
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>Even or Odd Checker</h2>
+
+    <label for="numInput">Enter a number:</label>
+    <input type="text" id="numInput" placeholder="Enter a number" />
+
+    <button onclick="checkEvenOdd()">Check</button>
+</body>
+</html>
